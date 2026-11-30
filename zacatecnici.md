@@ -101,6 +101,15 @@ Kurz bude organizován a veden [Lukášem Doktorem](../lectors/ldoktor)
   * koordinace na jedné mapě (dojdi ale vyhni se)
 * Ovládání myši - děti zkoušely ovládat auto ve hře Live For Speed pomocí myši (není to tak jednoduché, jak by se mohlo zdát)
 
+## 10. hodina (2026-11-26)
+
+* Boffin
+  * [Jak funguje elektřina](https://www.youtube.com/watch?v=mc979OhitAg) (povídali jsme si o atomech, valenčních vrstvách, el. obvodech)
+  * Zapojování různých schémátek, vliv polarity, ...
+
+<img align="right" src="zacatecnici-1-10-boffin-small.jpg" data-full="zacatecnici-1-10-boffin.jpg" style="height:85px" class="obrazek">
+
+
 <div id="overlay" class="overlay hidden">
   <span id="prev" class="nav">&#9664;</span>
   <img id="overlay-img" src="" alt="Obrázek">
