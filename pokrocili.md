@@ -100,6 +100,19 @@ Kurz bude organizován a veden [Lukášem Doktorem](../lectors/ldoktor)
 * [Micro:bit](../assets/microbit)
   * Dokončování závodních strojů pomocí stavebnic "Wonder building kitem".
 
+## 11. hodina (2026-12-03)
+
+<img align="right" src="pokrocili-1-11-microbit-small.jpg" data-full="pokrocili-1-11-microbit.jpg" style="height:85px" class="obrazek">
+
+* [Micro:bit](../assets/microbit)
+  * Poslední úpravy, první závod - drag race, následné opravy a úpravy strojů
+
+## 12. hodina (2026-12-10)
+
+* [Micro:bit](../assets/microbit)
+  * Drobné opravy, další drag race na kratší vzdálenost, slalom a test maximálního stoupání
+
+
 <div id="overlay" class="overlay hidden">
   <span id="prev" class="nav">&#9664;</span>
   <img id="overlay-img" src="" alt="Obrázek">

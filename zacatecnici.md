@@ -109,6 +109,27 @@ Kurz bude organizován a veden [Lukášem Doktorem](../lectors/ldoktor)
 
 <img align="right" src="zacatecnici-1-10-boffin-small.jpg" data-full="zacatecnici-1-10-boffin.jpg" style="height:85px" class="obrazek">
 
+## 11. hodina (2026-12-03)
+
+<img align="right" src="zacatecnici-1-11-boffin-small.jpg" data-full="zacatecnici-1-11-boffin.jpg" style="height:85px" class="obrazek">
+
+* Boffin
+  * [Něco málo o elektrickém napětí](https://www.youtube.com/watch?v=w82aSjLuD_8) (napětí vs. práce, pokus s flaškou a vodním sloupcem jako analogie k baterii)
+  * Zapojování různých schémátek
+
+## 12. hodina (2026-12-10)
+
+<img align="right" src="zacatecnici-1-12-boffin-small.jpg" data-full="zacatecnici-1-12-boffin.jpg" style="height:85px" class="obrazek">
+<img align="right" src="zacatecnici-1-12-boffin2-small.jpg" data-full="zacatecnici-1-12-boffin2.jpg" style="height:85px" class="obrazek">
+<img align="right" src="zacatecnici-1-12-decko-small.jpg" data-full="zacatecnici-1-12-decko.jpg" style="height:85px" class="obrazek">
+
+* Boffin
+  * [Něco málo o elektrickém napětí](https://www.youtube.com/watch?v=w82aSjLuD_8) (sériové a paralelní zapojení baterií a spotřebičů)
+  * Sériové a paralelní zapojení žárovky a motůrku, měření napětí v různých místech obvodu
+  * Řazení baterií podle jejich "síly" (napětí), soutěž o nejsilnější baterii (či spojení baterií)
+* [Déčko adventní kalendář](https://decko.ceskatelevize.cz/advent)
+  * na závěr jsme si zkusili pár her z déčko adventního kalendáře
+
 
 <div id="overlay" class="overlay hidden">
   <span id="prev" class="nav">&#9664;</span>
