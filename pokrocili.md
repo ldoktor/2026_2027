@@ -112,6 +112,16 @@ Kurz bude organizován a veden [Lukášem Doktorem](../lectors/ldoktor)
 * [Micro:bit](../assets/microbit)
   * Drobné opravy, další drag race na kratší vzdálenost, slalom a test maximálního stoupání
 
+## 13. hodina (2026-12-17)
+
+<img align="right" src="pokrocili-1-13-microbit-small.jpg" data-full="pokrocili-1-13-microbit.jpg" style="height:85px" class="obrazek">
+
+* [Micro:bit](../assets/microbit)
+  * Další závody - extra krátký drag-race, maraton
+  * Vyhlášení výtězů a předání cen
+  * Vše je natočeno, můžete se těšit na video
+* Domácí ne-úkol - děti obdržely RLE zašifrovanou zprávu, pokud se budou nudit, mohou ji zkusit rozšifrovat. V opačném případě se na různé šifry podíváme v následující hodině a snad se nám podaří rozšifrovat i tuto zprávu.
+
 
 <div id="overlay" class="overlay hidden">
   <span id="prev" class="nav">&#9664;</span>

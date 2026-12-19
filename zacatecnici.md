@@ -130,6 +130,17 @@ Kurz bude organizován a veden [Lukášem Doktorem](../lectors/ldoktor)
 * [Déčko adventní kalendář](https://decko.ceskatelevize.cz/advent)
   * na závěr jsme si zkusili pár her z déčko adventního kalendáře
 
+## 13. hodina (2026-12-17)
+
+<img align="right" src="zacatecnici-1-13-beebot-small.jpg" data-full="zacatecnici-1-13-beebot.jpg" style="height:85px" class="obrazek">
+<img align="right" src="zacatecnici-1-13-beebot2-small.jpg" data-full="zacatecnici-1-13-beebot2.jpg" style="height:85px" class="obrazek">
+<img align="right" src="zacatecnici-1-13-beebot3-small.jpg" data-full="zacatecnici-1-13-beebot3.jpg" style="height:85px" class="obrazek">
+
+* Beebot
+  * Převlékli jsme si Beeboty na andílky ([základní převlek](https://blog.tts-group.co.uk/wp-content/uploads/2019/03/Bee-Bot_Jacket.pdf) + složená harmonika jako křídla)
+  * Naučili jsme Beeboty mluvit (dlouhé podržení tlačítka)
+  * Využili jsme stejné doby otočení vlevo a vpravo abychom nechali "andílky" potichu, nebo zpívat jednu notu. Při 6 andílcích nám to dává pěkný rozsah 6 not (pokud bychom využili i pauzu, mám not 12, ale ta je o něco kratší; případně i vpřed-vzad, ale tam je doba vykonávání ješte o mnoho odlišnější)
+* Domácí ne-úkol - děti obdržely RLE zašifrovanou zprávu, pokud se budou nudit, mohou ji zkusit rozšifrovat. V opačném případě se na různé šifry podíváme v následující hodině a snad se nám podaří rozšifrovat i tuto zprávu.
 
 <div id="overlay" class="overlay hidden">
   <span id="prev" class="nav">&#9664;</span>
